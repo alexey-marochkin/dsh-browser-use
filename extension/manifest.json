@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "DevOS · Browser Use",
+  "version": "1.2.0",
+  "description": "Передайте одну открытую вкладку выбранному чату DSH. Доступ отключается автоматически.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqH7UnIwfo7iCFp3jbPAuV+gJlq8mcAdODE2Z15/tBsw9Pg9ibJylEt4Mtfb6ST5iwAVN2Bqa0on+ibRnlwrFrXXA+n+RekmqS+gAhLzVvvkWgTVDhrUD4gDHycYwct9YmXgzs7+JBqLrVPUTxLz9oFMFs2t9PbD6KgkL/WafgNCa0g10vWvxJyvlpgAbU0+zri1YZWbuaLbHwOYLLgmu8NFeaUtdudjxsGfUEcuwRX8YY7QqnO6ZhO8ZgwGEscn0PdD5EgD83QIbvJhg7FCx4YuiH94wMSxrni7BIn5DH56B+6Ma6Lgv/0FoioaOYLSlvw3DTXz+YtQ/+498uroHMwIDAQAB",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html", "default_title": "Browser Use · DSH" },
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'none'; connect-src ws://127.0.0.1:36471"}
+}

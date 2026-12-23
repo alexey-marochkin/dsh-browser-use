@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser use (Playwright)",
+    "description": "用于隔离 Chromium 会话的 Playwright MCP 提供方（默认启用）。"
+  }
+}

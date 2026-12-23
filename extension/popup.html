@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Browser Use · DSH</title>
+    <link rel="stylesheet" href="popup.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <header>
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <path d="M16 25H9a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2v8M7 14h22" stroke="#638FF0" stroke-width="2.3" stroke-linecap="round"/>
+        <path d="M19 17.5 30 22l-5 1.8-1.6 5.2Z" fill="#9873D4" stroke="#9873D4" stroke-width="1.3" stroke-linejoin="round"/>
+      </svg>
+      <h1>Browser Use</h1>
+      <span id="status" role="status" tabindex="-1"></span>
+    </header>
+    <main>
+      <p id="error" role="alert"></p>
+      <div id="site" hidden>
+        <p id="tab"></p>
+        <strong id="origin" dir="ltr"></strong>
+      </div>
+      <p id="privacy" data-text="privacy" hidden></p>
+      <div id="setup" hidden>
+        <p data-text="readOnly"></p>
+        <label class="option"><input type="checkbox" id="control" aria-describedby="before"><span data-text="control"></span></label>
+        <p id="before" data-text="before" hidden></p>
+        <button type="button" id="start" data-text="start"></button>
+      </div>
+      <div id="session" hidden>
+        <p id="mode"></p>
+        <p id="background" data-text="background" hidden></p>
+        <p><span id="deadline"></span> <span id="remaining" role="timer"></span></p>
+        <div id="pair" hidden>
+          <label for="command" data-text="command"></label>
+          <textarea id="command" rows="2" dir="ltr" readonly autocomplete="off" spellcheck="false"></textarea>
+          <p data-text="instructions"></p>
+          <button type="button" id="copy" data-text="copy"></button>
+          <p id="feedback" role="status"></p>
+        </div>
+        <button type="button" id="stop"></button>
+        <p class="note" data-text="keepOpen"></p>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser use (Chrome DevTools)",
+    "description": "Провайдер Chrome DevTools MCP для инспекции страниц. Включайте только вместо провайдера Playwright."
+  }
+}

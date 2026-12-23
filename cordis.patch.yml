@@ -1,0 +1,28 @@
+- insert:
+    - id: devos-browser-registry
+      name: '@devos-dsh/browser-use/registry'
+    - id: devos-browser-window
+      name: '@devos-dsh/browser-use'
+    - id: devos-browser-tab
+      name: '@devos-dsh/browser-use/tab'
+      disabled: true
+    - id: devos-browser-playwright
+      name: '@devos-dsh/browser-use/provider-playwright'
+      config:
+        mode: launch
+        headless: true
+    - id: devos-browser-devtools
+      name: '@devos-dsh/browser-use/provider-devtools'
+      disabled: true
+      config:
+        mode: launch
+        headless: true
+    - id: devos-browser-stagehand
+      name: '@devos-dsh/browser-use/provider-stagehand'
+      disabled: true
+      config:
+        mode: launch
+        headless: true
+        model:
+          modelName: !!js process.env.DSH_STAGEHAND_MODEL
+          apiKey: !!js process.env.DSH_STAGEHAND_MODEL_API_KEY

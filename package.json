@@ -1,0 +1,68 @@
+{
+  "name": "@devos-dsh/browser-use",
+  "version": "1.3.1",
+  "description": "Browser Use: отдельный Chrome в фоне или в видимом окне текущего чата без расширения.",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": {
+    "name": "Alexey Marochkin",
+    "url": "https://github.com/alexey-marochkin"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexey-marochkin/dsh-browser-use.git"
+  },
+  "homepage": "https://devos.aicent.ru/dsh-plugins/browser-use/",
+  "bugs": {
+    "url": "https://github.com/alexey-marochkin/dsh-browser-use/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "browser-use",
+    "playwright",
+    "chrome",
+    "browser",
+    "on-demand",
+    "developer-os"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./tab": "./tab.js",
+    "./registry": "./registry.js",
+    "./provider-playwright": "./provider-playwright.js",
+    "./provider-devtools": "./provider-devtools.js",
+    "./provider-stagehand": "./provider-stagehand.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./registry/locale/*.json": "./locale/registry/*.json",
+    "./provider-playwright/locale/*.json": "./locale/provider-playwright/*.json",
+    "./provider-devtools/locale/*.json": "./locale/provider-devtools/*.json",
+    "./provider-stagehand/locale/*.json": "./locale/provider-stagehand/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "window.js", "tab.js", "registry.js", "session-mcp.js", "chrome-path.js", "provider-playwright.js", "provider-devtools.js", "provider-stagehand.js", "extension", "cordis.patch.yml", "locale", "icon.svg", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test --test-concurrency=1 test/*.test.js" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml", "platforms": ["win32"] } },
+  "dependencies": {
+    "playwright-core": "1.63.0-alpha-2026-08-31",
+    "ws": "8.22.0",
+    "@deepseek-ai/dsh-browser-use": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-experimental-browser-use-playwright-mcp": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-experimental-browser-use-chrome-devtools-mcp": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-experimental-browser-use-stagehand-native": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-mcp-client": "0.3.0-rc.5"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-scope": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-system-prompt": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5"
+  }
+}

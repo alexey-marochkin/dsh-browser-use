@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser use (Chrome DevTools)",
+    "description": "Chrome DevTools MCP provider for page inspection and diagnostics. Keep disabled when Playwright provider is active."
+  }
+}

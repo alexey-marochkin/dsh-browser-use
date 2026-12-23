@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser provider registry",
+    "description": "Общий реестр browserUse для провайдеров изолированного браузера. Должен быть включён."
+  }
+}

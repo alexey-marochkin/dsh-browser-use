@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Stagehand browser tools",
+    "description": "Stagehand 提供方（需配置 DSH_STAGEHAND_MODEL 与 API 密钥）。请与其他提供方二选一启用。"
+  }
+}

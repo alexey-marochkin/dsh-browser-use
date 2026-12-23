@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Stagehand browser tools",
+    "description": "Stagehand native provider (requires DSH_STAGEHAND_MODEL and API key). Keep disabled when another provider is active."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser Use · 在窗口或后台使用 Chrome",
+    "description": "在 Standard 会话中让助手打开网站以便手动登录，或运行 /browser-use visible。待操作暂停后自行登录，然后单独发送“已完成”。无需扩展程序。查看状态：/browser-use status。关闭窗口：/browser-use off。临时会话与后台 Chrome 和个人资料隔离。页面文字可能会发送给模型。可选的 Stagehand 单独计费。"
+  }
+}

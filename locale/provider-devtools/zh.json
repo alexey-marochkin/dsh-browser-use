@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser use (Chrome DevTools)",
+    "description": "用于页面检查与诊断的 Chrome DevTools MCP 提供方。请与 Playwright 提供方二选一启用。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser provider registry",
+    "description": "隔离浏览器提供方共用的 browserUse 注册表服务。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser Use · Provider registry",
+    "description": "Shared browserUse service registry required by the isolated browser providers."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser use (Playwright)",
+    "description": "Playwright MCP provider for isolated Chromium sessions (enabled by default)."
+  }
+}

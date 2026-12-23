@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser Use · Chrome in a window or in the background",
+    "description": "Ask to open a site for manual login or run /browser-use visible in a Standard chat. Wait for the pause, sign in yourself and send Ready as a separate message. No extension required. Check: /browser-use status. Close: /browser-use off. The temporary session is separate from background Chrome and your personal profile. Page text may reach the model. Optional Stagehand is billed separately."
+  }
+}

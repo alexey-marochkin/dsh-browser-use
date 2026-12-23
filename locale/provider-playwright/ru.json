@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser use (Playwright)",
+    "description": "Провайдер Playwright MCP для изолированного Chrome (включён по умолчанию)."
+  }
+}

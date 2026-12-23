@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Stagehand browser tools",
+    "description": "Провайдер Stagehand (нужны DSH_STAGEHAND_MODEL и ключ API). Включайте только вместо других провайдеров."
+  }
+}
